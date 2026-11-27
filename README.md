@@ -14,7 +14,7 @@ Final-year BCA student, aspiring Data Analyst, based in Bengaluru, India.
 Projects will appear here as I build them. Check my pinned repositories above.
 
 ## 📫 Connect with me
-- LinkedIn: [https://www.linkedin.com/in/harshitha-r-846225316]
+- LinkedIn: [https://www.linkedin.com/in/harshithar852006]
 - Email: harshitharharshithar12@gmail.com
 
 ⭐ Open to Data Analyst and Junior Analyst opportunities.
